@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Android Playground</string>
+    <string name="eyebrow">YOUR NEW PROJECT</string>
+    <string name="welcome_title">Welcome to your next project</string>
+    <string name="welcome_description">A simple, ready-to-run starting point for your Android app. Make it yours, one screen at a time.</string>
+    <string name="card_title">A clean starting point</string>
+    <string name="card_description">Your app is set up and ready for your ideas. Replace this screen with the features you want to build.</string>
+    <string name="get_started">Get started</string>
+    <string name="ready_hint">Tap Get started when you are ready.</string>
+    <string name="ready_message">You are all set. Start building something great.</string>
+</resources>
