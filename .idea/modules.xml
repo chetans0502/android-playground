@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/GridLayoutCompatSample/GridLayoutCompatSample.iml" filepath="$PROJECT_DIR$/GridLayoutCompatSample/GridLayoutCompatSample.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PinnedHeaderListViewSample/PinnedHeaderListViewSample.iml" filepath="$PROJECT_DIR$/PinnedHeaderListViewSample/PinnedHeaderListViewSample.iml" />
+      <module fileurl="file://$PROJECT_DIR$/SplashScreenSample/SplashScreenSample.iml" filepath="$PROJECT_DIR$/SplashScreenSample/SplashScreenSample.iml" />
+      <module fileurl="file://$PROJECT_DIR$/SwipeyTabsSample/SwipeyTabsSample.iml" filepath="$PROJECT_DIR$/SwipeyTabsSample/SwipeyTabsSample.iml" />
+      <module fileurl="file://$PROJECT_DIR$/SplashScreenSample/appium-tests/appium-tests.iml" filepath="$PROJECT_DIR$/SplashScreenSample/appium-tests/appium-tests.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/chetans0502-ubiquitous-giggle.iml" filepath="$PROJECT_DIR$/.idea/chetans0502-ubiquitous-giggle.iml" />
+    </modules>
+  </component>
+</project>
